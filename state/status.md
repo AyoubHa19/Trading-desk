@@ -1,4 +1,4 @@
-# Paper desk status — 2026-12-13 23:00 New York
+# Paper desk status — 2026-12-14 00:00 New York
 
 PAPER ONLY. No real orders. Prices: OKX public API.
 
