@@ -1,3 +1,4 @@
 time_utc,event
 2026-11-17 15:22:02.051875+00:00,"champion: config changed, old positions closed, equity carried 99.95"
 2026-12-19 01:00:26.743949+00:00,"champion HALT ('2026-12-19 00:00:00+00:00', '3 losing trades in a row')"
+2026-12-24 21:00:32.172335+00:00,"champion HALT ('2026-12-24 20:00:00+00:00', '3 losing trades in a row')"
