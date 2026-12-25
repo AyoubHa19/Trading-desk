@@ -40,7 +40,7 @@
      "funding": 0.0,
      "stop_dist0": 3951.8666666666686,
      "best": 49283.0,
-     "bars": 1,
+     "bars": 2,
      "why": {
       "rule": "trend_4h",
       "price_now": 49322.7,
@@ -63,7 +63,7 @@
      "funding": 0.0,
      "stop_dist0": 129.85000000000005,
      "best": 1561.91,
-     "bars": 1,
+     "bars": 2,
      "why": {
       "rule": "trend_4h",
       "price_now": 1563.18,
@@ -86,7 +86,7 @@
      "funding": 0.0,
      "stop_dist0": 54.63333333333321,
      "best": 3642.2,
-     "bars": 1,
+     "bars": 2,
      "why": {
       "rule": "trend_4h",
       "price_now": 3642.3,
@@ -109,7 +109,7 @@
      "funding": 0.0,
      "stop_dist0": 4.916666666666664,
      "best": 61.24,
-     "bars": 1,
+     "bars": 2,
      "why": {
       "rule": "trend_4h",
       "price_now": 61.31,
@@ -771,13 +771,13 @@
     "SOL": 0.0007
    }
   },
-  "closed_through": "2026-12-25 05:00:00+00:00",
-  "opened_bar": "2026-12-25 06:00:00+00:00",
+  "closed_through": "2026-12-25 06:00:00+00:00",
+  "opened_bar": "2026-12-25 07:00:00+00:00",
   "live_open": {
-   "BTC": 49679.9,
-   "ETH": 1573.53,
-   "GOLD": 3642.5,
-   "SOL": 61.74
+   "BTC": 49695.3,
+   "ETH": 1572.48,
+   "GOLD": 3642.4,
+   "SOL": 61.65
   }
  }
 }
