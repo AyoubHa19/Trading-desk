@@ -1,9 +1,9 @@
-# Paper desk status — 2026-12-27 18:41 New York
+# Paper desk status — 2026-12-27 19:00 New York
 
 PAPER ONLY. No real orders. Prices: OKX public API.
 
 ## champion: trend_4h (passed all gates)
-- realized equity: $101.21 (start $100)
+- realized equity: $101.20 (start $100)
 - today: halted=False  | losing streak=2
 - open BTC: LONG 0.000181 @ 49283.0000, stop 45331.1333, risk $0.72
 - open ETH: LONG 0.013403 @ 1561.9100, stop 1432.0600, risk $1.74
