@@ -1,16 +1,16 @@
-# Paper desk status — 2026-12-29 06:00 New York
+# Paper desk status — 2026-12-29 07:00 New York
 
 PAPER ONLY. No real orders. Prices: OKX public API.
 
 ## champion: trend_4h (passed all gates)
-- realized equity: $99.87 (start $100)
-- today: halted=False  | losing streak=1
-- open BTC: LONG 0.000235 @ 49134.0000, stop 46144.4000, risk $0.70
+- realized equity: $99.65 (start $100)
+- today: halted=False  | losing streak=2
+- open BTC: SHORT 0.000239 @ 48262.3000, stop 51172.0000, risk $0.70
 - open ETH: LONG 0.016028 @ 1579.3500, stop 1473.0067, risk $1.70
 - open GOLD: SHORT 0.020009 @ 3613.8000, stop 3698.9667, risk $1.70
 - open SOL: SHORT 0.423352 @ 59.5800, stop 63.3300, risk $1.59
-- trade BTC L 2026-12-25 05:00→2026-12-28 08:00 pnl $-0.21 (halt)
 - trade ETH L 2026-12-25 05:00→2026-12-28 08:00 pnl $-0.41 (halt)
 - trade GOLD S 2026-12-25 05:00→2026-12-28 08:00 pnl $0.78 (halt)
 - trade SOL S 2026-12-28 08:00→2026-12-28 08:00 pnl $-0.09 (halt)
 - trade SOL L 2026-12-29 05:00→2026-12-29 08:00 pnl $-0.25 (signal)
+- trade BTC L 2026-12-29 05:00→2026-12-29 12:00 pnl $-0.22 (signal)
